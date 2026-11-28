@@ -1,0 +1,8 @@
+{
+  "name": "RadioGuide",
+  "description": "AI-Powered Radiography Positioning Assistant — Understand Every Position.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
